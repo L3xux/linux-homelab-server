@@ -51,3 +51,7 @@ Commands used:
 ```bash
 sudo adduser l3xux
 sudo usermod -aG sudo l3xux
+```
+
+```text
+screenshots
